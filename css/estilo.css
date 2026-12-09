@@ -20,9 +20,12 @@ body {
 
 /* Foto circular do perfil */
 .perfil img {
-    width: 100px;
-    border-radius: 50%;
-    margin-bottom: 15px;
+    width: 150px;
+    height: auto;
+    object-fit: cover;
+    border-radius: 25px 25px 25px 25px;
+    border-color: #0056b3;
+    border: inset;
 }
 
 /* Nome do perfil */
